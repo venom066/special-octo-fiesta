@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T02:45:34.432649",
-  "total": 74,
+  "updated_at": "2026-12-28T10:33:37.225330",
+  "total": 77,
   "listings": [
     {
       "source": "carsensor",
@@ -11,7 +11,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7635734216/index.html",
       "fingerprint": "carsensor_AU7635734216",
       "watch_name": "V90 CC D4",
-      "scraped_at": "2026-12-28T02:40:56.114918",
+      "scraped_at": "2026-12-28T10:28:49.970746",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7635734216/index.html"
@@ -26,7 +26,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7593676706/index.html",
       "fingerprint": "carsensor_AU7593676706",
       "watch_name": "V90 CC D4",
-      "scraped_at": "2026-12-28T02:40:56.115982",
+      "scraped_at": "2026-12-28T10:28:49.971823",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7593676706/index.html"
@@ -41,25 +41,10 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7547759407/index.html",
       "fingerprint": "carsensor_AU7547759407",
       "watch_name": "V90 CC D4",
-      "scraped_at": "2026-12-28T02:40:56.116973",
+      "scraped_at": "2026-12-28T10:28:49.972817",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7547759407/index.html"
-      }
-    },
-    {
-      "source": "carsensor",
-      "title": "ボルボ V90クロスカントリー D4 AWD プロ ディーゼルターボ 4WD サンルーフ Bowers&Wilkins 後で 「お気に入り画面」 で じっくり比較検討できます！ 今後、表示させない ☆",
-      "year": 2020,
-      "distance_km": 63000,
-      "price_man": 329,
-      "url": "https://www.carsensor.net/usedcar/detail/AU7422445748/index.html",
-      "fingerprint": "carsensor_AU7422445748",
-      "watch_name": "V90 CC D4",
-      "scraped_at": "2026-12-28T02:40:56.117865",
-      "image_url": null,
-      "sources": {
-        "carsensor": "https://www.carsensor.net/usedcar/detail/AU7422445748/index.html"
       }
     },
     {
@@ -71,10 +56,25 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7471607035/index.html",
       "fingerprint": "carsensor_AU7471607035",
       "watch_name": "V90 CC D4",
-      "scraped_at": "2026-12-28T02:40:56.118837",
+      "scraped_at": "2026-12-28T10:28:49.973739",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7471607035/index.html"
+      }
+    },
+    {
+      "source": "carsensor",
+      "title": "ボルボ V90クロスカントリー D4 AWD プロ ディーゼルターボ 4WD サンルーフ Bowers&Wilkins 後で 「お気に入り画面」 で じっくり比較検討できます！ 今後、表示させない ☆",
+      "year": 2020,
+      "distance_km": 63000,
+      "price_man": 329,
+      "url": "https://www.carsensor.net/usedcar/detail/AU7422445748/index.html",
+      "fingerprint": "carsensor_AU7422445748",
+      "watch_name": "V90 CC D4",
+      "scraped_at": "2026-12-28T10:28:49.974519",
+      "image_url": null,
+      "sources": {
+        "carsensor": "https://www.carsensor.net/usedcar/detail/AU7422445748/index.html"
       }
     },
     {
@@ -86,7 +86,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7582984039/index.html",
       "fingerprint": "carsensor_AU7582984039",
       "watch_name": "V90 CC D4",
-      "scraped_at": "2026-12-28T02:40:56.119761",
+      "scraped_at": "2026-12-28T10:28:49.975277",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7582984039/index.html"
@@ -101,7 +101,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7614142749/index.html",
       "fingerprint": "carsensor_AU7614142749",
       "watch_name": "V90 CC D4",
-      "scraped_at": "2026-12-28T02:40:56.120696",
+      "scraped_at": "2026-12-28T10:28:49.976062",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7614142749/index.html"
@@ -116,7 +116,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7552926229/index.html",
       "fingerprint": "carsensor_AU7552926229",
       "watch_name": "V90 CC D4",
-      "scraped_at": "2026-12-28T02:40:56.121644",
+      "scraped_at": "2026-12-28T10:28:49.977045",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7552926229/index.html"
@@ -131,7 +131,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7343427968/index.html",
       "fingerprint": "carsensor_AU7343427968",
       "watch_name": "V90 D4+T8",
-      "scraped_at": "2026-12-28T02:41:27.371783",
+      "scraped_at": "2026-12-28T10:29:21.855556",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7343427968/index.html"
@@ -146,7 +146,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7513930589/index.html",
       "fingerprint": "carsensor_AU7513930589",
       "watch_name": "V90 D4+T8",
-      "scraped_at": "2026-12-28T02:41:27.372802",
+      "scraped_at": "2026-12-28T10:29:21.856364",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7513930589/index.html"
@@ -161,7 +161,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7596129414/index.html",
       "fingerprint": "carsensor_AU7596129414",
       "watch_name": "V90 D4+T8",
-      "scraped_at": "2026-12-28T02:41:27.373775",
+      "scraped_at": "2026-12-28T10:29:21.857148",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7596129414/index.html"
@@ -176,7 +176,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7620948909/index.html",
       "fingerprint": "carsensor_AU7620948909",
       "watch_name": "V90 D4+T8",
-      "scraped_at": "2026-12-28T02:41:27.374778",
+      "scraped_at": "2026-12-28T10:29:21.857940",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7620948909/index.html"
@@ -191,7 +191,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7032031394/index.html",
       "fingerprint": "carsensor_AU7032031394",
       "watch_name": "V90 D4+T8",
-      "scraped_at": "2026-12-28T02:41:27.375708",
+      "scraped_at": "2026-12-28T10:29:21.858729",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7032031394/index.html"
@@ -206,7 +206,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7634199917/index.html",
       "fingerprint": "carsensor_AU7634199917",
       "watch_name": "V90 D4+T8",
-      "scraped_at": "2026-12-28T02:41:27.376668",
+      "scraped_at": "2026-12-28T10:29:21.859562",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7634199917/index.html"
@@ -221,10 +221,25 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7627495769/index.html",
       "fingerprint": "carsensor_AU7627495769",
       "watch_name": "V90 D4+T8",
-      "scraped_at": "2026-12-28T02:41:27.377581",
+      "scraped_at": "2026-12-28T10:29:21.860295",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7627495769/index.html"
+      }
+    },
+    {
+      "source": "carsensor",
+      "title": "ボルボ V90 D4 ノルディック エディション ディーゼルターボ 2年保証付 パノラマガラスサンルーフ harman/kardonプレミアムサウンド ヘッドアップディスプレイ ドラレコ アンバー本革",
+      "year": 2020,
+      "distance_km": 77000,
+      "price_man": 289,
+      "url": "https://www.carsensor.net/usedcar/detail/AU7638630285/index.html",
+      "fingerprint": "carsensor_AU7638630285",
+      "watch_name": "V90 D4+T8",
+      "scraped_at": "2026-12-28T10:29:21.861094",
+      "image_url": null,
+      "sources": {
+        "carsensor": "https://www.carsensor.net/usedcar/detail/AU7638630285/index.html"
       }
     },
     {
@@ -236,7 +251,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7509955873/index.html",
       "fingerprint": "carsensor_AU7509955873",
       "watch_name": "V90 D4+T8",
-      "scraped_at": "2026-12-28T02:41:27.378484",
+      "scraped_at": "2026-12-28T10:29:21.861845",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7509955873/index.html"
@@ -251,7 +266,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7577273387/index.html",
       "fingerprint": "carsensor_AU7577273387",
       "watch_name": "XC60 D4+T",
-      "scraped_at": "2026-12-28T02:41:58.407784",
+      "scraped_at": "2026-12-28T10:29:54.251359",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7577273387/index.html"
@@ -266,7 +281,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7531083935/index.html",
       "fingerprint": "carsensor_AU7531083935",
       "watch_name": "XC60 D4+T",
-      "scraped_at": "2026-12-28T02:41:58.408757",
+      "scraped_at": "2026-12-28T10:29:54.252205",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7531083935/index.html"
@@ -281,7 +296,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7362368781/index.html",
       "fingerprint": "carsensor_AU7362368781",
       "watch_name": "XC60 D4+T",
-      "scraped_at": "2026-12-28T02:41:58.409692",
+      "scraped_at": "2026-12-28T10:29:54.253017",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7362368781/index.html"
@@ -296,7 +311,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7592152152/index.html",
       "fingerprint": "carsensor_AU7592152152",
       "watch_name": "XC60 D4+T",
-      "scraped_at": "2026-12-28T02:41:58.410636",
+      "scraped_at": "2026-12-28T10:29:54.253826",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7592152152/index.html"
@@ -307,15 +322,16 @@
       "title": "ボルボ XC60 D4 AWD モメンタム ディーゼルターボ 4WD 1オーナー車 禁煙車 取説有 レザーシート 360度カメラ パークアシスト ACC シートヒーター付き電動フロントシート ステアリ",
       "year": 2020,
       "distance_km": 52000,
-      "price_man": 308,
+      "price_man": 303,
       "url": "https://www.carsensor.net/usedcar/detail/AU7327616871/index.html",
       "fingerprint": "carsensor_AU7327616871",
       "watch_name": "XC60 D4+T",
-      "scraped_at": "2026-12-28T02:41:58.411577",
+      "scraped_at": "2026-12-28T10:29:54.254618",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7327616871/index.html"
-      }
+      },
+      "prev_price_man": 308
     },
     {
       "source": "carsensor",
@@ -326,7 +342,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7635386497/index.html",
       "fingerprint": "carsensor_AU7635386497",
       "watch_name": "XC60 D4+T",
-      "scraped_at": "2026-12-28T02:41:58.412488",
+      "scraped_at": "2026-12-28T10:29:54.255386",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7635386497/index.html"
@@ -341,7 +357,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7348227503/index.html",
       "fingerprint": "carsensor_AU7348227503",
       "watch_name": "XC60 D4+T",
-      "scraped_at": "2026-12-28T02:41:58.413395",
+      "scraped_at": "2026-12-28T10:29:54.256204",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7348227503/index.html"
@@ -356,7 +372,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7627669498/index.html",
       "fingerprint": "carsensor_AU7627669498",
       "watch_name": "XC60 D4+T",
-      "scraped_at": "2026-12-28T02:41:58.414283",
+      "scraped_at": "2026-12-28T10:29:54.256991",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7627669498/index.html"
@@ -371,7 +387,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7348817717/index.html",
       "fingerprint": "carsensor_AU7348817717",
       "watch_name": "XC60 D4+T",
-      "scraped_at": "2026-12-28T02:41:58.415215",
+      "scraped_at": "2026-12-28T10:29:54.257777",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7348817717/index.html"
@@ -386,10 +402,25 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7599399307/index.html",
       "fingerprint": "carsensor_AU7599399307",
       "watch_name": "XC60 D4+T",
-      "scraped_at": "2026-12-28T02:41:58.416114",
+      "scraped_at": "2026-12-28T10:29:54.258586",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7599399307/index.html"
+      }
+    },
+    {
+      "source": "carsensor",
+      "title": "ボルボ XC60 D4 AWD インスクリプション ディーゼルターボ 4WD 後で 「お気に入り画面」 で じっくり比較検討できます！ 今後、表示させない 支払総額 371 .8 万円 車両本体価格 ",
+      "year": 2020,
+      "distance_km": 54000,
+      "price_man": 371,
+      "url": "https://www.carsensor.net/usedcar/detail/AU7638267446/index.html",
+      "fingerprint": "carsensor_AU7638267446",
+      "watch_name": "XC60 D4+T",
+      "scraped_at": "2026-12-28T10:29:54.259289",
+      "image_url": null,
+      "sources": {
+        "carsensor": "https://www.carsensor.net/usedcar/detail/AU7638267446/index.html"
       }
     },
     {
@@ -401,7 +432,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7616067392/index.html",
       "fingerprint": "carsensor_AU7616067392",
       "watch_name": "XC60 D4+T",
-      "scraped_at": "2026-12-28T02:41:58.417037",
+      "scraped_at": "2026-12-28T10:29:54.260087",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7616067392/index.html"
@@ -416,7 +447,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7470169371/index.html",
       "fingerprint": "carsensor_AU7470169371",
       "watch_name": "V60 CC B5",
-      "scraped_at": "2026-12-28T02:42:29.425102",
+      "scraped_at": "2026-12-28T10:30:26.335715",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7470169371/index.html"
@@ -431,7 +462,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7276698593/index.html",
       "fingerprint": "carsensor_AU7276698593",
       "watch_name": "V60 CC B5",
-      "scraped_at": "2026-12-28T02:42:29.426106",
+      "scraped_at": "2026-12-28T10:30:26.336514",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7276698593/index.html"
@@ -446,7 +477,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7322422293/index.html",
       "fingerprint": "carsensor_AU7322422293",
       "watch_name": "V60 CC B5",
-      "scraped_at": "2026-12-28T02:42:29.427069",
+      "scraped_at": "2026-12-28T10:30:26.337296",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7322422293/index.html"
@@ -461,7 +492,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7362926250/index.html",
       "fingerprint": "carsensor_AU7362926250",
       "watch_name": "V60 CC B5",
-      "scraped_at": "2026-12-28T02:42:29.428015",
+      "scraped_at": "2026-12-28T10:30:26.338090",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7362926250/index.html"
@@ -476,7 +507,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7614480293/index.html",
       "fingerprint": "carsensor_AU7614480293",
       "watch_name": "V60 CC B5",
-      "scraped_at": "2026-12-28T02:42:29.428977",
+      "scraped_at": "2026-12-28T10:30:26.338906",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7614480293/index.html"
@@ -491,10 +522,25 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7452344785/index.html",
       "fingerprint": "carsensor_AU7452344785",
       "watch_name": "V60 CC B5",
-      "scraped_at": "2026-12-28T02:42:29.429811",
+      "scraped_at": "2026-12-28T10:30:26.339602",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7452344785/index.html"
+      }
+    },
+    {
+      "source": "carsensor",
+      "title": "ボルボ V60クロスカントリー B5 AWD プロ 4WD 白レザーシート ベンチレーションシート ハーマンカードンオーディオ 後席シートヒーター パワーバックドア 車間警告機能 ヘッドアップディスプ",
+      "year": 2021,
+      "distance_km": 31000,
+      "price_man": 339,
+      "url": "https://www.carsensor.net/usedcar/detail/AU7638463990/index.html",
+      "fingerprint": "carsensor_AU7638463990",
+      "watch_name": "V60 CC B5",
+      "scraped_at": "2026-12-28T10:30:26.340416",
+      "image_url": null,
+      "sources": {
+        "carsensor": "https://www.carsensor.net/usedcar/detail/AU7638463990/index.html"
       }
     },
     {
@@ -506,7 +552,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7530758313/index.html",
       "fingerprint": "carsensor_AU7530758313",
       "watch_name": "V60 CC B5",
-      "scraped_at": "2026-12-28T02:42:29.430797",
+      "scraped_at": "2026-12-28T10:30:26.341223",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7530758313/index.html"
@@ -521,7 +567,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7558076522/index.html",
       "fingerprint": "carsensor_AU7558076522",
       "watch_name": "V60 CC B5",
-      "scraped_at": "2026-12-28T02:42:29.431713",
+      "scraped_at": "2026-12-28T10:30:26.341993",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7558076522/index.html"
@@ -536,7 +582,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7619308339/index.html",
       "fingerprint": "carsensor_AU7619308339",
       "watch_name": "V60 CC B5",
-      "scraped_at": "2026-12-28T02:42:29.432656",
+      "scraped_at": "2026-12-28T10:30:26.342839",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7619308339/index.html"
@@ -551,7 +597,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7513474286/index.html",
       "fingerprint": "carsensor_AU7513474286",
       "watch_name": "V60 B(MHEV)~300M",
-      "scraped_at": "2026-12-28T02:43:00.437418",
+      "scraped_at": "2026-12-28T10:30:58.516764",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7513474286/index.html"
@@ -566,7 +612,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7576611801/index.html",
       "fingerprint": "carsensor_AU7576611801",
       "watch_name": "V60 B(MHEV)~300M",
-      "scraped_at": "2026-12-28T02:43:00.438353",
+      "scraped_at": "2026-12-28T10:30:58.517541",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7576611801/index.html"
@@ -581,7 +627,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7591514200/index.html",
       "fingerprint": "carsensor_AU7591514200",
       "watch_name": "V60 B(MHEV)~300M",
-      "scraped_at": "2026-12-28T02:43:00.439275",
+      "scraped_at": "2026-12-28T10:30:58.518295",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7591514200/index.html"
@@ -596,7 +642,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7311046731/index.html",
       "fingerprint": "carsensor_AU7311046731",
       "watch_name": "V60 B(MHEV)~300M",
-      "scraped_at": "2026-12-28T02:43:00.440242",
+      "scraped_at": "2026-12-28T10:30:58.519117",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7311046731/index.html"
@@ -611,7 +657,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7493473636/index.html",
       "fingerprint": "carsensor_AU7493473636",
       "watch_name": "V60 B(MHEV)~300M",
-      "scraped_at": "2026-12-28T02:43:00.441146",
+      "scraped_at": "2026-12-28T10:30:58.519932",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7493473636/index.html"
@@ -626,7 +672,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7354994043/index.html",
       "fingerprint": "carsensor_AU7354994043",
       "watch_name": "V60 B(MHEV)~300M",
-      "scraped_at": "2026-12-28T02:43:00.442014",
+      "scraped_at": "2026-12-28T10:30:58.520695",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7354994043/index.html"
@@ -641,7 +687,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7216902260/index.html",
       "fingerprint": "carsensor_AU7216902260",
       "watch_name": "V60 B(MHEV)~300M",
-      "scraped_at": "2026-12-28T02:43:00.442906",
+      "scraped_at": "2026-12-28T10:30:58.521444",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7216902260/index.html"
@@ -656,7 +702,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7474238935/index.html",
       "fingerprint": "carsensor_AU7474238935",
       "watch_name": "V60 B(MHEV)~300M",
-      "scraped_at": "2026-12-28T02:43:00.443845",
+      "scraped_at": "2026-12-28T10:30:58.522272",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7474238935/index.html"
@@ -671,7 +717,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7638267608/index.html",
       "fingerprint": "carsensor_AU7638267608",
       "watch_name": "V60 B(MHEV)~300M",
-      "scraped_at": "2026-12-28T02:43:00.444786",
+      "scraped_at": "2026-12-28T10:30:58.523089",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7638267608/index.html"
@@ -686,7 +732,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7549888182/index.html",
       "fingerprint": "carsensor_AU7549888182",
       "watch_name": "V60 B(MHEV)~300M",
-      "scraped_at": "2026-12-28T02:43:00.445716",
+      "scraped_at": "2026-12-28T10:30:58.523913",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7549888182/index.html"
@@ -701,7 +747,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7524908113/index.html",
       "fingerprint": "carsensor_AU7524908113",
       "watch_name": "V60 PHEV",
-      "scraped_at": "2026-12-28T02:43:31.545150",
+      "scraped_at": "2026-12-28T10:31:30.698529",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7524908113/index.html"
@@ -716,7 +762,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7580882956/index.html",
       "fingerprint": "carsensor_AU7580882956",
       "watch_name": "V60 PHEV",
-      "scraped_at": "2026-12-28T02:43:31.546065",
+      "scraped_at": "2026-12-28T10:31:30.699271",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7580882956/index.html"
@@ -731,7 +777,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7513042941/index.html",
       "fingerprint": "carsensor_AU7513042941",
       "watch_name": "V60 PHEV",
-      "scraped_at": "2026-12-28T02:43:31.546992",
+      "scraped_at": "2026-12-28T10:31:30.700034",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7513042941/index.html"
@@ -746,7 +792,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7133579660/index.html",
       "fingerprint": "carsensor_AU7133579660",
       "watch_name": "V60 PHEV",
-      "scraped_at": "2026-12-28T02:43:31.547909",
+      "scraped_at": "2026-12-28T10:31:30.700806",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7133579660/index.html"
@@ -761,7 +807,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7470170629/index.html",
       "fingerprint": "carsensor_AU7470170629",
       "watch_name": "V60 PHEV",
-      "scraped_at": "2026-12-28T02:43:31.548826",
+      "scraped_at": "2026-12-28T10:31:30.701577",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7470170629/index.html"
@@ -776,7 +822,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7265117951/index.html",
       "fingerprint": "carsensor_AU7265117951",
       "watch_name": "V60 PHEV",
-      "scraped_at": "2026-12-28T02:43:31.549753",
+      "scraped_at": "2026-12-28T10:31:30.702361",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7265117951/index.html"
@@ -791,7 +837,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7582997483/index.html",
       "fingerprint": "carsensor_AU7582997483",
       "watch_name": "V60 PHEV",
-      "scraped_at": "2026-12-28T02:43:31.550695",
+      "scraped_at": "2026-12-28T10:31:30.703146",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7582997483/index.html"
@@ -806,7 +852,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7301341604/index.html",
       "fingerprint": "carsensor_AU7301341604",
       "watch_name": "V60 PHEV",
-      "scraped_at": "2026-12-28T02:43:31.551619",
+      "scraped_at": "2026-12-28T10:31:30.703938",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7301341604/index.html"
@@ -821,7 +867,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7394983376/index.html",
       "fingerprint": "carsensor_AU7394983376",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.701866",
+      "scraped_at": "2026-12-28T10:32:02.873106",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7394983376/index.html"
@@ -836,7 +882,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7560962191/index.html",
       "fingerprint": "carsensor_AU7560962191",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.702851",
+      "scraped_at": "2026-12-28T10:32:02.873916",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7560962191/index.html"
@@ -851,7 +897,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7577273590/index.html",
       "fingerprint": "carsensor_AU7577273590",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.703792",
+      "scraped_at": "2026-12-28T10:32:02.874712",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7577273590/index.html"
@@ -866,7 +912,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7513925697/index.html",
       "fingerprint": "carsensor_AU7513925697",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.704721",
+      "scraped_at": "2026-12-28T10:32:02.875509",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7513925697/index.html"
@@ -881,7 +927,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7467248533/index.html",
       "fingerprint": "carsensor_AU7467248533",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.705607",
+      "scraped_at": "2026-12-28T10:32:02.876247",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7467248533/index.html"
@@ -896,7 +942,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7577270455/index.html",
       "fingerprint": "carsensor_AU7577270455",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.706553",
+      "scraped_at": "2026-12-28T10:32:02.877044",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7577270455/index.html"
@@ -911,7 +957,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7561611989/index.html",
       "fingerprint": "carsensor_AU7561611989",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.707381",
+      "scraped_at": "2026-12-28T10:32:02.877765",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7561611989/index.html"
@@ -926,7 +972,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7630004297/index.html",
       "fingerprint": "carsensor_AU7630004297",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.708312",
+      "scraped_at": "2026-12-28T10:32:02.878589",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7630004297/index.html"
@@ -941,7 +987,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7477306996/index.html",
       "fingerprint": "carsensor_AU7477306996",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.709223",
+      "scraped_at": "2026-12-28T10:32:02.879379",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7477306996/index.html"
@@ -956,7 +1002,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU6904360275/index.html",
       "fingerprint": "carsensor_AU6904360275",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.710138",
+      "scraped_at": "2026-12-28T10:32:02.880186",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU6904360275/index.html"
@@ -971,7 +1017,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7513042520/index.html",
       "fingerprint": "carsensor_AU7513042520",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.711092",
+      "scraped_at": "2026-12-28T10:32:02.880985",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7513042520/index.html"
@@ -986,7 +1032,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7635741915/index.html",
       "fingerprint": "carsensor_AU7635741915",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.711801",
+      "scraped_at": "2026-12-28T10:32:02.881574",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7635741915/index.html"
@@ -1001,7 +1047,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7181889930/index.html",
       "fingerprint": "carsensor_AU7181889930",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.712693",
+      "scraped_at": "2026-12-28T10:32:02.882328",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7181889930/index.html"
@@ -1016,7 +1062,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7446053223/index.html",
       "fingerprint": "carsensor_AU7446053223",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.713611",
+      "scraped_at": "2026-12-28T10:32:02.883146",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7446053223/index.html"
@@ -1031,7 +1077,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7394984995/index.html",
       "fingerprint": "carsensor_AU7394984995",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.714556",
+      "scraped_at": "2026-12-28T10:32:02.883947",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7394984995/index.html"
@@ -1046,7 +1092,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7619147455/index.html",
       "fingerprint": "carsensor_AU7619147455",
       "watch_name": "A4アバントTDI",
-      "scraped_at": "2026-12-28T02:44:02.715413",
+      "scraped_at": "2026-12-28T10:32:02.884686",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7619147455/index.html"
@@ -1061,7 +1107,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7524907093/index.html",
       "fingerprint": "carsensor_AU7524907093",
       "watch_name": "アルテオンSB",
-      "scraped_at": "2026-12-28T02:44:33.617791",
+      "scraped_at": "2026-12-28T10:32:35.041956",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7524907093/index.html"
@@ -1076,7 +1122,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7510466713/index.html",
       "fingerprint": "carsensor_AU7510466713",
       "watch_name": "アルテオンSB",
-      "scraped_at": "2026-12-28T02:44:33.618756",
+      "scraped_at": "2026-12-28T10:32:35.042735",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7510466713/index.html"
@@ -1091,7 +1137,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7450484292/index.html",
       "fingerprint": "carsensor_AU7450484292",
       "watch_name": "アルテオンSB",
-      "scraped_at": "2026-12-28T02:44:33.619696",
+      "scraped_at": "2026-12-28T10:32:35.043503",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7450484292/index.html"
@@ -1106,7 +1152,7 @@
       "url": "https://www.carsensor.net/usedcar/detail/AU7146401988/index.html",
       "fingerprint": "carsensor_AU7146401988",
       "watch_name": "ポルシェ ~350M",
-      "scraped_at": "2026-12-28T02:45:04.395497",
+      "scraped_at": "2026-12-28T10:33:07.031166",
       "image_url": null,
       "sources": {
         "carsensor": "https://www.carsensor.net/usedcar/detail/AU7146401988/index.html"
